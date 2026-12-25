@@ -93,6 +93,7 @@ Solver dicts: `placement`, `k`, `cost` (incl. v0), `optimal`,
   | Sec. 6.3 addition: time-expanded comparison | `700000 + 1000 n + s` | `run_time_expanded_comparison.py` |
   | Sec. 6.5 addition: larger heuristics instances | `310000 + 1000 n + s` | `run_heuristics_large.py` |
   | Sec. 6.5 addition: random source (1,080 instances) | `31000 + s` (graphs); source `random.Random("rand|<class>|<n>|<s>")` | `run_random_source.py` |
+  | Secs. 6.5/6.6 addition: H2/H3 k-cap | `310000 + 1000 n + s` (large; Sec. 6.6 testbed as in Sec. 6.6) | `run_kcap.py` |
   | Sec. 6.3 addition: BA diagnosis (d = 16, w = 10) | `910000 + s` | `run_ba_diagnosis.py` |
   | Sec. 6.3 addition: BA contrast (d = 8, w = 3) | `920000 + s` | `run_ba_diagnosis.py` |
   | Evaluation timing (not reported in the paper) | `20000 + 1000 n + s` | `run_evaluation_timing.py` |
@@ -115,6 +116,12 @@ Solver dicts: `placement`, `k`, `cost` (incl. v0), `optimal`,
     NumPy `default_rng(0)`, 2,000 resamples (in `summarize.py`).
   - Evaluation timing placements:
     `random.Random("B2|<class>|<n>|<s>")` with the class lower-case.
+  - Secs. 6.5/6.6 H2/H3 k-cap (`run_kcap.py`): cap relaxation (all
+    candidates) and candidate restriction to `1 <= T_M <= 2`
+    (also `<= 3`), with/without the paper cap `k <= 3 deg(v0) + 5`.
+    Large instances reuse the larger-heuristics set (180); testbed
+    instances are the Sec. 6.6 heuristics set (180). Reference costs
+    are not recomputed; H3 betweenness sampling seed 0.
 - Solver and limits. Exact solutions use SciPy `milp` (HiGHS 1.8.0 in
   the Section 6.1 environment; Python 3.13.18 / SciPy 1.16.3 for the
   later additions). `solve_dacs_static` defaults to the 600 s limit
