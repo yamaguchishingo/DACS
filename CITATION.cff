@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the paper and FIT IoT-LAB (Adjih et al., 2015)."
+title: "DACS: code and results"
+authors:
+  - family-names: "Yamaguchi"
+    given-names: "Shingo"
+license: MIT
+date-released: 2026-12-22
+# Add preferred-citation and repository-code after acceptance.

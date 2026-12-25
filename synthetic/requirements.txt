@@ -1,0 +1,6 @@
+# Versions used for the Sec. 6.3/6.5 additions (Python 3.13.18).
+# Sec. 6.1 used HiGHS 1.8.0 through scipy.optimize.milp; the SciPy
+# version of that run was not recorded. Older versions should also work.
+numpy==2.4.6
+scipy==1.16.3
+networkx==3.7

@@ -1,0 +1,20 @@
+{
+  "mode": "full",
+  "retrieved": "2026-12-14",
+  "exclude_states": [
+    "Absent",
+    "Dead",
+    "Suspected"
+  ],
+  "main_radius": {
+    "grenoble": 3.0,
+    "lille": 4.0
+  },
+  "python": "3.13.18",
+  "scipy": "1.16.3",
+  "networkx": "3.7",
+  "numpy": "2.4.6",
+  "machine": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "time_limit": 600,
+  "seed": 42
+}

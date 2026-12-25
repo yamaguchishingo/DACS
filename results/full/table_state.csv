@@ -1,0 +1,25 @@
+w,rho,variant,site,n
+1.5,1.3333333333333333,excl. Dead/Absent/Suspected,grenoble,474
+3.0,2.066666666666667,excl. Dead/Absent/Suspected,grenoble,474
+5.0,2.6666666666666665,excl. Dead/Absent/Suspected,grenoble,474
+10.0,3.4744245524296673,excl. Dead/Absent/Suspected,grenoble,474
+1.5,1.3618181818181818,excl. Dead/Absent/Suspected,lille,193
+3.0,2.2,excl. Dead/Absent/Suspected,lille,193
+5.0,2.9642857142857144,excl. Dead/Absent/Suspected,lille,193
+10.0,3.4146341463414633,excl. Dead/Absent/Suspected,lille,193
+1.5,1.3571428571428572,excl. Dead/Absent,grenoble,565
+3.0,2.176470588235294,excl. Dead/Absent,grenoble,565
+5.0,2.83974358974359,excl. Dead/Absent,grenoble,565
+10.0,3.6815668202764975,excl. Dead/Absent,grenoble,565
+1.5,1.3717105263157894,excl. Dead/Absent,lille,213
+3.0,2.2679425837320575,excl. Dead/Absent,lille,213
+5.0,3.1295546558704452,excl. Dead/Absent,lille,213
+10.0,3.902439024390244,excl. Dead/Absent,lille,213
+1.5,1.3666666666666667,all nodes,grenoble,608
+3.0,2.2222222222222223,all nodes,grenoble,608
+5.0,2.9047619047619047,all nodes,grenoble,608
+10.0,3.898981324278438,all nodes,grenoble,608
+1.5,1.3636363636363635,all nodes,lille,236
+3.0,2.236111111111111,all nodes,lille,236
+5.0,3.0583333333333336,all nodes,lille,236
+10.0,4.4031746031746035,all nodes,lille,236

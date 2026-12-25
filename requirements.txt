@@ -1,0 +1,7 @@
+# Versions from results/full/run_info.json.
+# pandas/matplotlib versions were not recorded, so they are not pinned.
+numpy==2.4.6
+scipy==1.16.3
+networkx==3.7
+pandas
+matplotlib
