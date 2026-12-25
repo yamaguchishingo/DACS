@@ -1,4 +1,4 @@
-# Batch runners (Secs. 6.2-6.5)
+# Batch runners (Secs. 6.2-6.6)
 
 - `run_validation.py` - Sec. 6.2. A1 10,000 / A2 1,000 / A3 300.
   -> `validation.csv`
@@ -22,15 +22,22 @@
   `w` in {1.5, 3, 10}); graph seeds `31000 + s`, source from
   `random.Random("rand|<class>|<n>|<s>")`. Writes
   `random_source_results.csv` in the working directory.
+- `run_kcap.py` - Secs. 6.5/6.6 addition. H2/H3 k-cap sensitivity:
+  cap relaxation (all candidates) and candidate restriction to
+  `1 <= T_M <= 2` (also `<= 3`), with/without the paper cap
+  `k <= 3 deg(v0) + 5`. Large: larger-heuristics set (180);
+  testbed: Sec. 6.6 heuristics set (180); reference costs not
+  recomputed. -> `kcap_results.csv`
 - `run_ba_diagnosis.py` - Sec. 6.3 addition. -> `ba_diagnosis.csv`
 - `run_evaluation_timing.py` - not reported. -> `evaluation_timing.csv`
 - `summarize.py` - Tables 7-11, Figs. 4-6, into `results/summary/`
 - `check_environment.py` - Sec. 6.1 environment
 
-Conditions for the three additions are in their docstrings.
+Conditions for the additions are in their docstrings.
 Seeds: Sec. 6.3 `1000n + s`, Sec. 6.4 `5000 + s`, w-scan `9000 + s`,
 Sec. 6.5 `31000 + s`, time-expanded `700000 + 1000n + s`, larger
-heuristics `310000 + 1000n + s`, random source `31000 + s` (graphs),
+heuristics `310000 + 1000n + s`, random source `31000 + s` (graphs), k-cap (large)
+`310000 + 1000n + s`,
 BA `910000 + s` / `920000 + s`,
 evaluation timing `20000 + 1000n + s`. Full table in `../README.md`.
 6.4/6.5/w-scan seeds omit class and n, as in the original runs.
