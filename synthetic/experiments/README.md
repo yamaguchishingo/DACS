@@ -27,7 +27,8 @@
   `1 <= T_M <= 2` (also `<= 3`), with/without the paper cap
   `k <= 3 deg(v0) + 5`. Large: larger-heuristics set (180);
   testbed: Sec. 6.6 heuristics set (180); reference costs not
-  recomputed. -> `kcap_results.csv`
+  recomputed. For the synthetic (large) instances, run
+  `run_heuristics_large.py` first. -> `kcap_results.csv`
 - `run_ba_diagnosis.py` - Sec. 6.3 addition. -> `ba_diagnosis.csv`
 - `run_evaluation_timing.py` - not reported. -> `evaluation_timing.csv`
 - `summarize.py` - Tables 7-11, Figs. 4-6, into `results/summary/`
