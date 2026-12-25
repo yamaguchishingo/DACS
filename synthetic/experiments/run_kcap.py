@@ -244,6 +244,28 @@ def validate(rows):
     return msgs
 
 
+def print_mean_gaps(rows):
+    """Mean gap (%) by dataset, n_nominal, method, and variant.
+
+    These are the averages reported in the paper (e.g. 294.5% for
+    large, n_nominal=2000, H2, capN; 65.4% for testbed, H2, near2).
+    """
+    groups = {}
+    for r in rows:
+        key = (r["dataset"], r["n_nominal"], r["method"], r["variant"])
+        groups.setdefault(key, []).append(r["gap"])
+    print("\nMean gap (%) by dataset, n_nominal, method, variant:")
+    print(f"{'dataset':<8} {'n_nominal':>9} {'method':<6} "
+          f"{'variant':<9} {'count':>5} {'mean gap (%)':>12}")
+    for (dataset, n_nominal, method, variant), gaps in sorted(
+            groups.items(),
+            key=lambda kv: (kv[0][0], kv[0][1] or 0, kv[0][2],
+                            kv[0][3])):
+        print(f"{dataset:<8} {str(n_nominal or '-'):>9} {method:<6} "
+              f"{variant:<9} {len(gaps):>5} "
+              f"{100 * sum(gaps) / len(gaps):>12.1f}")
+
+
 def main():
     t0 = time.time()
     rows = run_testbed() + run_large()
@@ -258,6 +280,7 @@ def main():
         wr.writerows(rows)
     for m in validate(rows):
         print(m)
+    print_mean_gaps(rows)
     print(f"{len(rows)} rows, {time.time() - t0:.1f}s")
 
 
